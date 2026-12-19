@@ -92,5 +92,6 @@ p.getPatientDetails()
 ```
 ## Sample Output
 <img width="592" height="731" alt="image" src="https://github.com/user-attachments/assets/0be78c7e-fe18-4bc4-863c-9d1c32c551e3" />
+
 ## Result
 Thus, the Python program demonstrating hierarchical inheritance using Employee and Patient classes was executed successfully.
